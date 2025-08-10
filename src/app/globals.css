@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&display=swap");
+@import "tailwindcss";
+
+@font-face {
+  font-family: "PromptMedium";
+  src: url("/assets/fonts/prompt/Prompt-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PromptRegular";
+  src: url("/assets/fonts/prompt/Prompt-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-beskervville: "Baskervville", serif;
+  --font-prompt-regular: "PromptRegular", sans-serif;
+  --font-prompt-medium: "PromptMedium", sans-serif;
+  --color-primary: #040d10;
+  --color-secondary: #05161a;
+  --color-accent: #ffd28d;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
